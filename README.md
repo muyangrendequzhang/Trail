@@ -1,7 +1,7 @@
 <h1 align="center">Trail · 研迹</h1>
 
 <p align="center"><img src="packages/ui/src/assets/trail-logo.png" alt="Trail · 研迹" width="104" /></p>
-<p align="center"><a href="README.en.md">English</a> · 简体中文</p>
+<p align="center"><a href="README.en.md">English</a> · 简体中文 · <a href="README.tr.md">Türkçe</a></p>
 <p align="center">
   <strong>从市场线索到投资判断，让每一次研究都有迹可循。</strong><br />
   本地优先的 AI 投资研究桌面工作台，连接行情、图表、Agent、证据与持续复核。
@@ -31,9 +31,9 @@
 
 ### 产品介绍视频
 
-<p align="center"><a href="docs/media/trail-introduction.mp4"><img src="docs/media/trail-introduction-poster.png" alt="点击观看 Trail · 研迹产品介绍视频" width="1000" /></a></p>
+<p align="center"><a href="https://ydflow.github.io/Trail/"><img src="docs/media/trail-introduction-poster.png" alt="点击观看 Trail · 研迹产品介绍视频" width="1000" /></a></p>
 
-<p align="center"><a href="docs/media/trail-introduction.mp4">▶ 观看产品介绍视频</a> · 1 分钟</p>
+<p align="center"><a href="https://ydflow.github.io/Trail/">▶ 观看产品介绍视频</a> · 42 秒 · 1080p · <a href="https://github.com/ydflow/Trail/raw/main/docs/media/trail-introduction.mp4">下载</a></p>
 
 ### 深度研究：行情、证据与判断，在同一工作区
 
@@ -276,20 +276,17 @@ start-trail.cmd
 
 ## 贡献者
 
-感谢每一位为 Trail · 研迹贡献代码、文档、测试与反馈的参与者。
+**感谢每一位和我们一起打磨 Trail · 研迹的朋友。** 从提交代码、补充文档，到验证修复、复现问题和分享使用反馈，你们的参与让这个研究工作台更可靠，也更好用。
 
 <p>
-  <a href="https://github.com/ydflow"><img src="https://avatars.githubusercontent.com/u/314143294?s=128&amp;v=4" width="64" height="64" alt="ydflow" title="ydflow" /></a>
-  <a href="https://github.com/kbkb628"><img src="https://avatars.githubusercontent.com/u/278338969?s=128&amp;v=4" width="64" height="64" alt="kbkb628" title="kbkb628" /></a>
-  <a href="https://github.com/yu1128-L"><img src="https://avatars.githubusercontent.com/u/296164533?s=128&amp;v=4" width="64" height="64" alt="yu1128-L" title="yu1128-L" /></a>
-  <a href="https://github.com/yjg-djb"><img src="https://avatars.githubusercontent.com/u/189134749?s=128&amp;v=4" width="64" height="64" alt="yjg-djb" title="yjg-djb" /></a>
-  <a href="https://github.com/daifu1016"><img src="https://avatars.githubusercontent.com/u/154257270?s=128&amp;v=4" width="64" height="64" alt="daifu1016" title="daifu1016" /></a>
-  <a href="https://github.com/cursoragent"><img src="https://avatars.githubusercontent.com/u/199161495?s=128&amp;v=4" width="64" height="64" alt="cursoragent" title="cursoragent" /></a>
-  <a href="https://github.com/qxr666-sga"><img src="https://avatars.githubusercontent.com/u/201861063?s=128&amp;v=4" width="64" height="64" alt="qxr666-sga" title="qxr666-sga" /></a>
+  <a href="https://github.com/ydflow/Trail/graphs/contributors">
+    <picture>
+      <source media="(max-width: 600px)" srcset="https://contrib.rocks/image?repo=ydflow/Trail&amp;columns=6" />
+      <img src="https://contrib.rocks/image?repo=ydflow/Trail" alt="Trail · 研迹的 GitHub 贡献者头像墙" />
+    </picture>
+  </a>
 </p>
-
-[查看完整贡献记录](https://github.com/ydflow/Trail/graphs/contributors) · 名单依据 GitHub 仓库侧栏的 Contributors 展示维护，包含自动化账号。
 
 ---
 
-<p align="center"><sub>Trail · 研迹 — 研究留下痕迹。</sub></p>
+<p align="center"><sub><img src="packages/ui/src/assets/trail-logo.png" width="16" height="16" align="absmiddle" alt="" />&nbsp;Trail · 研迹 — 研究留下痕迹。</sub></p>
